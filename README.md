@@ -23,6 +23,12 @@ Cofounder & COO at **LightMind Tech Ltd**
 - 🪙 [**LazyArtCoin**](https://coin.lazying.art/) — view separate network balances, save public addresses, and connect your LazyingArt account. [Ethereum token (2026)](https://etherscan.io/token/0x59D29c62F41B10dD580Cc9D428C79E0D3d6685a4).
 - 🌐 [**LazyArt Network**](https://lac.lazying.art/) — explore the network, connect an Ethereum-compatible wallet, and use native LAC.
 
+## Apps for independent study
+
+- **Bunko** · [Read a Japanese story](https://lachlan.lazying.art/Bunko/?book=chumon-no-ooi-ryoriten) with furigana and parallel text. [App Store](https://apps.apple.com/app/id6815137919) · [Google Play](https://play.google.com/store/apps/details?id=art.lazying.bunko)
+- **AiMemo** · [Save a note](https://aimemo.lazying.art/) after each chapter and ask for a practice question. Manual web notes are free. [Compare AI plans](https://lazying.art/aimemo-plans/) · [App Store](https://apps.apple.com/app/id6757573920)
+- **Musia** · Slow down a phrase, loop it and practise the chord change. [Mac App Store](https://apps.apple.com/app/id6816265930) · [Google Play](https://play.google.com/store/apps/details?id=art.lazying.musia)
+
 ## Work with LazyingArt
 
 Six fixed-scope software and content sprints are open at **USD 250 or USD 500**. Each page shows the public proof and exact boundary before a free fit check; no source upload or payment is needed before we agree on scope. Hardware is quoted separately.
