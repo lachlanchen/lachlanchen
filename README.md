@@ -25,22 +25,11 @@ Cofounder & COO at **LightMind Tech Ltd**
 
 ## Apps for independent study
 
+- **L & N** · [Did you hear *light* or *night*?](https://lazying.art/listen/) Try the same listening game in Mandarin or Cantonese. [App Store](https://apps.apple.com/app/id6808872450) · [Google Play, free starter](https://play.google.com/store/apps/details?id=art.lazying.landn)
+- **ClearPair** · [Fit シ, ツ, ソ and ン into one Japanese sentence](https://lazying.art/listen/kana.html) about buying a T-shirt. [App Store, all eight courses](https://apps.apple.com/app/id6819458905) · [Google Play, Japanese](https://play.google.com/store/apps/details?id=art.lazying.clearpair.japanese)
 - **Bunko** · [Read a Japanese story](https://lachlan.lazying.art/Bunko/?book=chumon-no-ooi-ryoriten) with furigana and parallel text. [App Store](https://apps.apple.com/app/id6815137919) · [Google Play](https://play.google.com/store/apps/details?id=art.lazying.bunko)
 - **AiMemo** · [Save a note](https://aimemo.lazying.art/) after each chapter and ask for a practice question. Manual web notes are free. [Compare AI plans](https://lazying.art/aimemo-plans/) · [App Store](https://apps.apple.com/app/id6757573920)
 - **Musia** · Slow down a phrase, loop it and practise the chord change. [Mac App Store](https://apps.apple.com/app/id6816265930) · [Google Play](https://play.google.com/store/apps/details?id=art.lazying.musia)
-
-## Work with LazyingArt
-
-Six fixed-scope software and content sprints are open at **USD 250 or USD 500**. Each page shows the public proof and exact boundary before a free fit check; no source upload or payment is needed before we agree on scope. Hardware is quoted separately.
-
-| Bring | Receive | Start here |
-| --- | --- | --- |
-| One MCP server at one pinned repository revision, with up to eight tools and resources | An authority map, a sanitized ten-check protocol packet, and a narrow go/no-go report with one limited recheck | [Executed sample](https://lazying.art/mcp-boundary-review/sample-report/?utm_source=github&utm_medium=profile&utm_campaign=mcp_boundary_review&utm_content=profile_sample) · [Free public-repository preflight](https://lazying.art/mcp-boundary-review/?utm_source=github&utm_medium=profile&utm_campaign=mcp_boundary_review&utm_content=profile_preflight#preflight) · [Fit check](https://lazying.art/mcp-boundary-review/fit-check/?utm_source=github&utm_medium=profile&utm_campaign=mcp_boundary_review&utm_content=profile_fit_check) |
-| One named OpenHI stage, one existing workstation, and one rights-cleared dataset or public sample | A pinned environment, commands, outputs and logs, failure ledger, and go/no-go report | [OpenHI reproducibility sprint · USD 500](https://lazying.art/openhi-reproducibility/?utm_source=github&utm_medium=profile&utm_campaign=openhi_reproducibility&utm_content=service_chooser) |
-| A private book, dictionary, or document collection | A data, privacy, citation, and provenance map plus a small browser proof on your existing machine | [Collection-fit sprint](https://lazying.art/lkt/?utm_source=github&utm_medium=profile&utm_campaign=local_knowledge_terminal_pilot&utm_content=service_chooser) |
-| One reachable relay and up to three existing computers | A topology and exposure map, key-role review, and recovery and acceptance checks | [LazyRemote network-fit review](https://remote.lazying.art/?utm_source=github&utm_medium=profile&utm_campaign=uu_remote_bridge&utm_content=service_chooser#review) |
-| One LaTeX manuscript | A clean build, issue ledger, and reproducible baseline-to-revision redline | [Manuscript build & redline](https://lazying.art/manuscript-sprint/?utm_source=github&utm_medium=profile&utm_campaign=manuscript_sprint_pilot&utm_content=service_chooser) |
-| One rights-cleared English lecture | Reviewed subtitles, an editable bilingual source, a pocket study PDF, and a short preview | [Bilingual lecture pack](https://lazying.art/lecture-pack/?utm_source=github&utm_medium=profile&utm_campaign=bilingual_lecture_pack_pilot&utm_content=service_chooser) |
 
 ## Focus
 
@@ -77,6 +66,7 @@ Browse [apps, books and tools](https://lazying.art/products/), the [website dire
 
 ## Contact
 
+Join a book riddle on [Threads](https://www.threads.com/@lazying.art) or try a physics puzzle on [Instagram](https://www.instagram.com/lazying.art/).
 
 [![GitHub](https://img.shields.io/badge/GitHub-lachlanchen-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lachlanchen)
 [![Email](https://img.shields.io/badge/Email-lach@lazying.art-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lach@lazying.art)
